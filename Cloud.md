@@ -38,3 +38,55 @@ User ───────────────┤
 7. Reverse Proxy
 8. Workers
 9. Zero Trust
+
+- Cloudflare in an interview 
+
+Cloudflare is a global cloud and network infrastructure platform that provides services such as DNS, CDN, caching, DDoS protection, WAF, SSL/TLS, and edge computing. It sits between users and origin servers to improve website performance, security, and reliability.
+
+- "Cloudflare is a hosting comapany that provides a content delivery network (CDN) and security services to protect websites from DDoS attacks and other online threats. It also offers performance optimization features to improve website speed and reliability."
+
+                    USER
+                      │
+                      ↓
+                ┌───────────┐
+                │ CLOUDFLARE│
+                └───────────┘
+                 │    │    │
+                 │    │    └── WAF
+                 │    └─────── CDN / Cache
+                 └──────────── DNS / Proxy
+                      │
+                      ↓
+                YOUR SERVER
+                      │
+                      ↓
+                   DATABASE
+
+
+- Real world example of Cloudflare
+
+React frontend
++
+Node.js backend
++
+MySQL database
+
+-   Architecture 
+
+                    INTERNET
+                        │
+                        ↓
+                  Cloudflare
+              ┌─────────┼─────────┐
+              │         │         │
+             DNS       CDN       WAF
+              │         │         │
+              └─────────┼─────────┘
+                        ↓
+                  Node.js API
+                        ↓
+                     MySQL
+
+
+
+
