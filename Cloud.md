@@ -19,7 +19,7 @@ In simple words:
 
 
 
-
+_
                        ┌── Cloudflare ──→ Server
                     │
 User ───────────────┤
